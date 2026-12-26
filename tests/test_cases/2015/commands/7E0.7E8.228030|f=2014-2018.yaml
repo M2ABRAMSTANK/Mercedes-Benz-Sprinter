@@ -1,0 +1,18 @@
+# Synthetic single-frame decoder cases. No vehicle capture.
+command_id: 7E0.7E8.228030|f=2014-2018
+test_cases:
+- expected_values:
+    SPRINTER_21D_CHARGE_AIR_T: -459.0
+  response: 7E8056280300000
+- expected_values:
+    SPRINTER_21D_CHARGE_AIR_T: -406.62
+  response: 7E8056280300123
+- expected_values:
+    SPRINTER_21D_CHARGE_AIR_T: 81.0
+  response: 7E8056280300BB8
+- expected_values:
+    SPRINTER_21D_CHARGE_AIR_T: 5439.42
+  response: 7E8056280308001
+- expected_values:
+    SPRINTER_21D_CHARGE_AIR_T: 11337.3
+  response: 7E805628030FFFF
